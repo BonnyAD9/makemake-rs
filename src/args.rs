@@ -51,7 +51,7 @@ impl Args {
 
         // TODO: use try_set after pareg update
 
-        while let Some(arg) = args.next() {
+        while let Some(arg) = args.next_str() {
             match arg {
                 "-h" | "--help" | "-?" => {
                     set_action(&mut action, Action::Help, &args)?
