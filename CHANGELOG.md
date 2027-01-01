@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## v2.2.3
+- Update dependencies.
+
 ## v2.2.2
 ### Changes
 - Update help.
