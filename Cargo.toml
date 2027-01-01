@@ -4,7 +4,6 @@ version = "2.2.2"
 edition = "2024"
 license-file = "LICENSE"
 description = "Create and load folder templates."
-homepage = "https://github.com/BonnyAD9/makemake-rs"
 repository = "https://github.com/BonnyAD9/makemake-rs"
 readme = "README.md"
 
